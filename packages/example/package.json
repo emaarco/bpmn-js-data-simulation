@@ -23,7 +23,7 @@
     "camunda-bpmn-js-behaviors": "1.18.0",
     "camunda-bpmn-moddle": "8.0.2",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "zeebe-bpmn-moddle": "2.0.0"
   }
 }
