@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/emaarco/bpmn-js-data-simulation/compare/v0.7.1...v0.7.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump the npm-minor-patch group with 14 updates ([#51](https://github.com/emaarco/bpmn-js-data-simulation/issues/51)) ([176a0f4](https://github.com/emaarco/bpmn-js-data-simulation/commit/176a0f4768493c46b4a2bed1056c3fdf0b92eb75))
+
 ## [0.7.1](https://github.com/emaarco/bpmn-js-data-simulation/compare/v0.7.0...v0.7.1) (2026-11-27)
 
 
