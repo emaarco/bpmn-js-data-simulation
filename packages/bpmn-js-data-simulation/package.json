@@ -44,7 +44,7 @@
     "lint:deps": "depcruise src --config .dependency-cruiser.cjs --output-type err"
   },
   "dependencies": {
-    "feelin": "^8.3.1"
+    "feelin": "^8.7.0"
   },
   "peerDependencies": {
     "bpmn-js": ">=18",
@@ -60,7 +60,7 @@
     }
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "29.1.1",
+    "@rollup/plugin-commonjs": "29.1.2",
     "@rollup/plugin-node-resolve": "16.1.0",
     "@types/node": "26.6.12",
     "bpmn-js": "18.33.1",
@@ -71,8 +71,8 @@
     "diagram-js": "15.30.1",
     "didi": "12.0.0",
     "esbuild": "0.28.2",
-    "jsdom": "31.1.0",
-    "rollup": "4.70.2",
+    "jsdom": "31.3.0",
+    "rollup": "4.71.1",
     "rollup-plugin-esbuild": "6.2.1",
     "typescript": "6.0.3",
     "vitest": "5.1.2",

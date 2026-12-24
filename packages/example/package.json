@@ -12,18 +12,18 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@bpmn-io/properties-panel": "3.61.0",
+    "@bpmn-io/properties-panel": "3.62.0",
     "@emaarco/bpmn-js-data-simulation": "*",
     "@fontsource-variable/geist": "5.3.1",
     "@fontsource-variable/geist-mono": "5.3.1",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "bpmn-js": "18.33.1",
     "bpmn-js-properties-panel": "5.65.4",
     "bpmn-js-token-simulation": "1.1.0",
     "camunda-bpmn-js-behaviors": "1.18.0",
     "camunda-bpmn-moddle": "8.0.2",
     "typescript": "6.0.3",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "zeebe-bpmn-moddle": "2.1.0"
   }
 }
