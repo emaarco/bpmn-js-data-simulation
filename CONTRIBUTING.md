@@ -26,7 +26,8 @@ npm run lint          # oxlint
 npm run lint:deps     # dependency-cruiser architecture check
 npm run lint:bpmn     # bpmnlint on every BPMN model (Miragon strict preset)
 npm run knip          # unused files, exports and dependencies
-npm run format        # prettier
+npm run format        # prettier, rewrites files
+npm run format:check  # prettier, only reports unformatted files
 npm run build         # build the library (Rollup → ESM + CJS + d.ts + CSS)
 npm run dev           # run the example modeler (Vite, http://localhost:5179)
 npm run test:e2e      # Playwright E2E against the example app
@@ -73,6 +74,7 @@ rehearse the publish. Install it with
 ```bash
 npm run typecheck
 npm run lint
+npm run format:check
 npm run lint:deps
 npm run lint:bpmn
 npm run knip

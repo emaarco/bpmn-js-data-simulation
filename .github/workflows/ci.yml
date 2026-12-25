@@ -35,6 +35,11 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Format check (prettier)
+        # Independent of the Node version — run once, on the lowest supported Node.
+        if: matrix.node-version == 22
+        run: npm run format:check
+
       - name: BPMN models (bpmnlint)
         run: npm run lint:bpmn
 
