@@ -31,10 +31,10 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "@miragon/bpmnlint-plugin-rules": "0.26.0",
+    "@miragon/bpmnlint-plugin-rules": "0.27.0",
     "bpmnlint": "12.2.0",
-    "knip": "6.56.2",
-    "oxlint": "1.98.0",
+    "knip": "6.58.0",
+    "oxlint": "1.99.0",
     "prettier": "3.10.3"
   }
 }
